@@ -1,0 +1,14 @@
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\bin\Debug\net8.0\Fuvar.exe
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\bin\Debug\net8.0\Fuvar.deps.json
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\bin\Debug\net8.0\Fuvar.runtimeconfig.json
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\bin\Debug\net8.0\Fuvar.dll
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\bin\Debug\net8.0\Fuvar.pdb
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\obj\Debug\net8.0\Fuvar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\obj\Debug\net8.0\Fuvar.AssemblyInfoInputs.cache
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\obj\Debug\net8.0\Fuvar.AssemblyInfo.cs
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\obj\Debug\net8.0\Fuvar.csproj.CoreCompileInputs.cache
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\obj\Debug\net8.0\Fuvar.dll
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\obj\Debug\net8.0\refint\Fuvar.dll
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\obj\Debug\net8.0\Fuvar.pdb
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\obj\Debug\net8.0\Fuvar.genruntimeconfig.cache
+C:\Users\toth.peter.sandor\source\repos\Fuvar\Fuvar\obj\Debug\net8.0\ref\Fuvar.dll
